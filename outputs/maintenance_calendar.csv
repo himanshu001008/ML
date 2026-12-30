@@ -1,0 +1,13 @@
+bus_id,predicted_service_status,suggested_maintenance_date,kilometres_since_service,breakdowns_last_3_months,maintenance_priority,maintenance_probability_pct
+BUS-017,Service Required,2026-12-19,1107,5,High,92.3
+BUS-029,Service Required,2026-12-19,1341,4,High,91.0
+BUS-028,Service Required,2026-12-20,1240,4,High,84.4
+BUS-013,Service Required,2026-12-20,1311,4,High,81.1
+BUS-027,Service Required,2026-12-21,6163,2,High,78.7
+BUS-004,Service Required,2026-12-21,933,3,High,72.5
+BUS-016,Service Required,2026-12-22,950,3,High,65.3
+BUS-008,Service Required,2026-12-22,1448,2,Medium,61.2
+BUS-030,Service Required,2026-12-23,1169,2,Medium,60.2
+BUS-025,Service Required,2026-12-23,4833,2,Medium,56.6
+BUS-007,Service Required,2026-12-24,2160,2,Medium,54.1
+BUS-026,Service Required,2026-12-25,849,2,Medium,51.4

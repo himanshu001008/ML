@@ -1,0 +1,9 @@
+bus_id,scenario,kilometres_since_service,breakdowns_last_3_months,vehicle_age_years,tyre_wear_percentage,expected_output,predicted_output,maintenance_probability_pct,pass_fail
+TEST-BUS-01,"New bus, low mileage, zero breakdowns, low tyre wear",1200,0,2,18.0,No Service Required,No Service Required,2.4,Pass
+TEST-BUS-02,"Young bus, moderate mileage, zero breakdowns, mild tyre wear",4200,0,4,35.0,No Service Required,No Service Required,6.8,Pass
+TEST-BUS-03,Severe breakdown history (4 breakdowns) on older bus,3200,4,11,72.0,Service Required,Service Required,96.1,Pass
+TEST-BUS-04,"Very high mileage (11,500 km), high tyre wear (82%), 2 breakdowns",11500,2,9,82.0,Service Required,Service Required,85.0,Pass
+TEST-BUS-05,"Borderline: high mileage (9,200 km) but 0 breakdowns and newer bus",9200,0,3,55.0,Service Required,No Service Required,39.4,Fail
+TEST-BUS-06,Borderline: older bus (12 yrs) with 1 breakdown but recently serviced,1500,1,12,48.0,No Service Required,No Service Required,31.9,Pass
+TEST-BUS-07,Moderate-age bus with 3 recent breakdowns and worn tyres,5400,3,8,68.5,Service Required,Service Required,89.9,Pass
+TEST-BUS-08,"Recently serviced bus, 0 breakdowns, moderate age and low wear",900,0,6,26.0,No Service Required,No Service Required,6.0,Pass

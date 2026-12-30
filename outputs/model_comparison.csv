@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall,F1-Score,False Negatives (Missed Maintenance),False Positives
+LogisticRegression,0.7167,0.6286,0.5116,0.5641,21,13
+MLPClassifier,0.7083,0.6,0.5581,0.5783,19,16
